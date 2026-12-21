@@ -646,6 +646,7 @@ See also <https://en.wikipedia.org/wiki/List_of_streaming_media_systems>, <https
 
 ## 杂项/其它
 
+  * [AI Panel](https://ai.dtok.io) - MIT-licensed self-hosted AI API gateway / token relay written in Go (Kratos) and React, with OpenAI and Anthropic compatibility, multi-upstream key pools and automatic failover, rate limits, and prepaid usage billing. ([Demo](https://demo.ai.dtok.io), [Source Code](https://github.com/ai-dashboad/ai-panel)) `MIT` `Go`
   * [EasyBook Project](http://easybook-project.org/) - Book publishing as easy as it should be. ([Source Code](https://github.com/javiereguiluz/easybook)) `MIT` `PHP`
   * [GeneWeb](https://geneweb.tuxfamily.org/wiki/GeneWeb) - GeneWeb is an open source genealogy software written in OCaml. It comes with a Web interface and can be used off-line or as a Web service. ([Demo](https://demo.geneweb.tuxfamily.org/gw7/), [Source Code](https://github.com/geneweb/geneweb)) `GPLv2` `OCAML`
   * [King Phisher](https://github.com/securestate/king-phisher) - King Phisher is a tool for testing and promoting user awareness by simulating real world phishing attacks. `BSD` `Python`
