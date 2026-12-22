@@ -845,6 +845,7 @@ See **[Ticketing](#ticketing)**
 
 ### IDE/工具
 
+  * [CodeNomad](https://codenomad.neuralnomadsai.org/) - Self-hosted Rust desktop, web, and mobile workspace for OpenCode with parallel agent sessions, Git worktrees, built-in web previews, and scheduled missions. ([Source Code](https://github.com/NeuralNomadsAI/CodeNomad)) `MIT` `Rust`
   * [Codiad](http://codiad.com/) - A web-based IDE framework with a small footprint and minimal requirements. ([Source Code](https://github.com/Codiad/Codiad))
   * [Eclipse Che](http://www.eclipse.org/che/) - Open source workspace server and cloud IDE. ([Source Code](https://github.com/eclipse/che)) `EPLv1` `Docker/Java`
   * [ICEcoder](https://icecoder.net/) - ICEcoder is a web IDE / browser based code editor, which allows you to develop websites directly within the web browser. ([Demo](http://demo.icecoder.net/ICEcoder/), [Source Code](https://github.com/mattpass/ICEcoder)) `MIT` `PHP`
