@@ -794,6 +794,7 @@ See https://github.com/n1trux/awesome-sysadmin#monitoring and https://github.com
   * [Swiperproxy](https://swiperproxy.github.io/) - A lightning-fast, open source web proxy that is easy for you to run and customize. ([Demo](http://proxy.donttrustrobots.nl/), [Source Code](https://github.com/swiperproxy/swiperproxy)) `MIT`
   * [Tinyproxy](https://banu.com/tinyproxy/) - Light-weight HTTP/HTTPS proxy daemon. ([Source Code](https://git.banu.com/tinyproxy/)) `GPLv2` `C`
   * [Traefik](https://traefik.io/) - Træfɪk is a modern HTTP reverse proxy and load balancer made to deploy microservices with ease. It supports several backends (Docker, Swarm, Mesos/Marathon, …) to manage its configuration automatically and dynamically. ([Source Code](https://github.com/containous/traefik)) `MIT` `Go`
+  * [Viya](https://viya.861010.xyz/) - 自托管 Caddy 可视化管理面板，支持反向代理、静态站点(SPA)、ACME 自动证书、多厂商 DDNS 与 TCP/UDP 四层转发，提供单二进制与 Docker 部署。 ([Source Code](https://github.com/ringer520/viya-proxy)) `MIT` `Go`
 
 
 ## 稍后阅读列表
