@@ -819,6 +819,7 @@ See also [Ticketing](#ticketing), [Task management/To-do lists](#task-management
 
   * [Apache Bloodhound](https://bloodhound.apache.org/) - Manage software products, Keep track of features, tasks and bugs. `Apache` `Python`
   * [CaseBox](https://www.casebox.org) - Manage all your organisation's information in one system.
+  * [DooTask](https://www.dootask.com) - Open-source self-hosted team workspace and project management platform with Kanban, Gantt charts, encrypted team chat, collaborative documents, mind maps, flowcharts, and MCP workflows. ([Demo](https://demo.dootask.com), [Source Code](https://github.com/kuaifan/dootask)) `AGPL-3.0` `PHP`
   * [Fossil](https://www.fossil-scm.org/index.html/doc/trunk/www/index.wiki) - Distributed version control system featuring wiki and bug tracker - `BSD` `C`
   * [gitbucket](https://gitbucket.github.io/gitbucket-news/) - The easily installable GitHub clone powered by Scala ([Source Code](https://github.com/gitbucket/gitbucket))
   * [GitLab](http://gitlab.org/) - Self Hosted Git Management Application - GitLab is open source software to collaborate on code. Manage git repositories with fine grained access controls that keep your code secure. Perform code reviews and enhance collaboration with merge requests. Each project can also have an issue tracker and a wiki. ([Public instance](https://git.framasoft.org/))
