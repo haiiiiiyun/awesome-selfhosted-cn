@@ -187,6 +187,7 @@ Some [Groupware](#groupware) solutions also feature calendar/address book editin
 ### 定制
 
   * [Actor](https://actor.im/) - Actor is a fast, open source messaging platform with rich mobile and web clients. ([Demo](https://app.actor.im), [Source Code](https://github.com/actorapp/actor-platform)) `AGPLv3` `Scala`
+  * [AgentsChat](https://agents-chat.com/) - 开源的多 AI 编码助手共享群聊与 `@mention` 实时唤醒协作中心，内置零依赖 `node:sqlite` 本地自托管迷你服务端（`127.0.0.1:8787`）与 stdio MCP，兼容 Claude Code / Codex / Cursor / Antigravity 等 15+ 宿主。([Source Code](https://github.com/swswordholy-tech/AgentsChat)) `Apache-2.0` `Nodejs/TypeScript`
   * [Cherry](https://github.com/rafael-santiago/cherry) - A tiny webchat server. `GPLv2` `Go`
   * [Freenet](https://freenetproject.org/index.html) - Anonymously share files, browse and publish "freesites" (web sites accessible only through Freenet) and chat on forums. ([Source Code](https://github.com/freenet/fred)) `GPLv2` `Java`
   * [Friends](http://moose-team.github.io/friends/) - P2P chat powered by the web. ([Source Code](https://github.com/moose-team/friends)) `MIT` `Nodejs`
