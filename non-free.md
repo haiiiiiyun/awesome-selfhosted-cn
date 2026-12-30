@@ -64,6 +64,7 @@
 ## Project Management
   * [Active Collab](https://www.activecollab.com/) - Project management  - `⊘ Proprietary` `PHP`
   * [Duet](https://duetapp.com/) - `⊘ Proprietary` Invoicing and project management with an integrated client portal. ([Demo](https://duetapp.com/demo/#dashboard)) `PHP`
+  * [Manor AI](https://github.com/manor-os/manor-ai) - `Sustainable Use License 1.0` Builds AI agent workspaces for businesses, which you can try in the cloud or run locally with Docker Compose. `Python`
   * [Solo](http://www.getsoloapp.com/) - Solo is a free project management app created for freelancers. Create contacts, manage tasks, upload files, track project progress, and keep notes. ([Demo](http://www.getsoloapp.com/demo/)) `PHP`
 
 ## Self-hosting Solutions
