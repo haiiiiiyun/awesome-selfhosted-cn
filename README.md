@@ -429,6 +429,7 @@ See https://github.com/n1trux/awesome-sysadmin#dns
 ## 企业资源规划 ERP
 
 * [ERPNext](https://erpnext.com) - Free open source ERP system. ([Demo](https://demo.erpnext.com), [Source Code](https://github.com/frappe/erpnext)) `GPLv3` `Python`
+* [obop](https://obop.dev/) - Self-hosted ERP for tracking sales leads, creating quotes, invoicing orders and managing inventory. ([Source Code](https://github.com/SpaceCorps/obop)) `AGPLv3` `Rust`
 * [Odoo](http://odoo.com) - Free open source ERP system. ([Demo](https://demo.odoo.com/), [Source Code](https://github.com/odoo/odoo)) `LGPLv3` `Python`
 * [Tryton](http://www.tryton.org/) - Free open source business solution. ([Demo](http://demo.tryton.org/), [Source Code](https://hg.tryton.org/)) `GPLv3` `Python/Javascript`
 
